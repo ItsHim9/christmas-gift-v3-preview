@@ -1,3 +1,5 @@
+> **TEMPORARY PREVIEW** — This repository hosts the V3 feature branch of `ItsHim9/christmas-gift` for real-device testing only. It is not production and will be removed after review.
+
 # christmas-gift
 
 An interactive, personalized Christmas greeting — a small digital gift that
